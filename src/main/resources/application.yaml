@@ -1,0 +1,3 @@
+spring:
+  application:
+    name: equipment_telemetry_platform_demo
